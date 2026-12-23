@@ -11,7 +11,7 @@ python labs/context.py
 python labs/context.py --tool 256 --sessions 4
 ```
 
-读 [第一课](lessons/01.md)，再看 [完整学习计划](PLAN.md)。用 [进度表](PROGRESS.md) 记录下一步。每次只做一个对照实验，时间不足时留下命令和未解决的问题。
+从 [第一课 · 上下文与 KV Cache](lessons/01.md) 或 [第二课 · 分词与聊天模板](lessons/02.md) 开始。用 [完整学习计划](PLAN.md) 浏览后续主题，用 [进度表](PROGRESS.md) 记录下一步。
 
 课程正文、实验步骤和练习统一写在 `lessons/` 下。聊天用于发文档入口、报告进度和处理学习中遇到的问题。
 
